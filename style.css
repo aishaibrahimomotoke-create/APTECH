@@ -1,0 +1,27 @@
+.green{
+    background-color: green;
+    color: aqua;
+    text-align: center;
+}
+.blue{
+    background-color: blue;
+    text-align: left;
+    color:red;
+}
+.pink{
+    background-color: pink;
+    color: aqua;
+    text-align: right;
+}
+.brg{
+    background-color: coral;
+}
+.hh{
+    color: aquamarine;
+}
+.bb{
+    color: darkred;
+}
+.form{
+    text-align: center;
+}

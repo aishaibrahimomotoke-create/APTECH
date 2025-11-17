@@ -1,0 +1,27 @@
+.polaride{
+    text-align: center;
+    margin-bottom: 25px;
+    width: 80%;
+}
+img{
+    
+    border-radius: 8px;
+    border: 2px solid black;
+    padding: 5px;
+    width:300px;
+    height: auto;
+    filter: blur(2px);
+}
+img:hover{
+    box-shadow: 0 0 2px 10px orange;
+}
+
+div.container{
+    /* text-align: center; */
+    padding: 10px 20px;
+    font-size: 10px;
+}
+.jjt{
+    font-size: larger;
+}
+

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+    <style>
+        div{
+            
+            margin-top: 100px;
+            margin-right: 450pxS;
+            background-color: aliceblue;
+        }
+
+        .navbar .logo{
+            font-size: 28px;
+            font-weight: bold;
+            color: aqua;
+        
+
+        }
+        p{
+            padding-left: 100px;
+            padding-right: 100px;
+            margin-top: 50px;
+            border-radius: 10px;
+            background-color: plum;
+
+        }
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        .navbar{
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 20px; 
+            align-items: center;
+        }
+
+        .navbar ul{
+            
+            display: flex;
+            gap: 20px;
+            margin:0;
+            padding: 40px;
+        
+            
+        }
+        
+    
+
+        .navbar ul li a{
+            text-decoration: none;
+            color:blue;
+            font-weight:bold;
+            font-size: 18px;
+            position:relative;
+            transition:color 0.3s;
+        }
+        .navbar ul li a:hover{
+            color:yellow;
+        }
+        
+        /* Dropdown (submenu) styles */
+        .navbar ul li .dropdown{
+            position: absolute;
+            top: calc(100% + 6px);
+            left: 0;
+            background: #ffffff;
+            min-width: 160px;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+            border-radius: 4px;
+            display: none; /* hidden by default; shown when parent has .open */
+            flex-direction: column;
+            padding: 6px 0;
+            z-index: 50;
+        }
+        body{
+            background-image: url("elegant dress.jpg");
+        }
+
+        /* show dropdown when parent has .open (used for click toggle) */
+        .navbar ul li.open > .dropdown{
+            display: flex;
+        }
+
+        .navbar ul li .dropdown a{
+            padding: 8px 14px;
+            color: #333;
+            font-weight: 500;
+            white-space: nowrap;
+        }
+
+        .navbar ul li .dropdown a:hover{
+            background: #f2f6f6;
+            color: #000;
+        }
+
+        /* Small visual hint for open state */
+        .navbar ul li.open > a.service-toggle{
+            color: #000;
+        }
+    </style>
+
+</head>
+
+<body>
+    <nav>
+        <a rel="dropdown" href="home.html">Home</a>
+        <a rel="dropdown" href="service.html">service</a>
+        <a rel="dropdown" href="about.html">about</a>
+    </nav>
+    
+    <div class="navbar">
+        <div class="logo">Logo</div>
+        <ul>
+            <li><a href="jk.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html" >contact</a></li>
+            <li><a href="service.html">service</a></li>
+            <li class="has-dropdown">
+                
+
+                </div>
+            </li>
+        </ul>
+        <div class="icon">
+            <i class="bx bx-home-heart"></i>
+            <i class="bx bxl-facebook-circle"></i>
+            <i class="bx bx-user-circle"></i>
+            </div>
+    </div>
+
+
+    <h2>learning programming</h2>
+    <div>  
+        <P>Lions are large, social cats native to Africa and India,
+         known as "the king of beasts" for their strength and courage.
+          They live in groups called prides and are apex predators that primarily
+           hunt large animals like zebras and wildebeest. Males have a distinctive mane, while
+            lionesses are the main hunters, and their loud roar can be heard for miles. Lions 
+            are currently classified as a vulnerable species due to threats like habitat 
+            loss and poaching </P>
+
+    </div>
+
+    
+    </script>
+</body>
+</html>

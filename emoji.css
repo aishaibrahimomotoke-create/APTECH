@@ -1,0 +1,35 @@
+.container{
+    display: flex;
+    background-color: blueviolet
+}
+.container{
+    background-color: white;
+    margin: 10px;
+    padding: 20px;
+    font-size: 24px;
+
+}
+.pagination li {
+    display: block;
+    padding: 8px 20px;
+    margin: 0 6px;
+    text-decoration: none;
+    border: 1px solid rgb(16, 18, 86);
+    border-radius: 10px;
+    box-shadow: 0 0 5px 0 chocolate;
+    color: blanchedalmond;
+
+    a{
+        text-decoration: none;
+        color: black;
+    }
+}
+.pagination li:hover{
+    background-color: aqua;
+    cursor: pointer;
+    a{
+        color: white;
+    }
+}
+
+    

@@ -1,0 +1,45 @@
+div{
+    width: 150px;
+    height: 150px;
+    background-color: yellow;
+    border: 1px solid black;
+}
+#mydiv2{
+    transform: rotate(-20deg);
+}
+#mydiv3{
+    transform: rotate(-20deg);
+}
+.transistion{
+    width: 100px;
+    background-color: aquamarine;
+    height: 100px;
+    transition: width 2s,height 2s, background-color 3s,transform;
+
+
+}
+.transistion:hover{
+    width : 400px;
+    height:300px;
+    background-color: orange;
+    transform: rotate();
+
+}
+.btn{
+    border-radius: 10px;
+    width: 90px;
+    background-color: aquamarine;
+    height: 10px;
+    transition: width 2s,height 2s, background-color 3s,transform;
+
+
+}
+.btn:hover{
+    width : 400px;
+    height:300px;
+    background-color: orange;
+    transform: rotate();
+
+}
+
+

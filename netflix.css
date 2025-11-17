@@ -1,0 +1,58 @@
+.net{
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    
+
+}
+.lay{
+    max-width: 600px;
+    padding: 80px;
+    color: aliceblue;
+    padding-top: 10px;
+}
+.form{
+    margin-top: 20px;
+}
+input[type="email"] {
+    padding: 10px;
+    width: 60%;
+    border: none;
+
+}
+body{
+    background-image:url(netflix.jpg);
+}
+button{
+    background-color: red;
+    color: aliceblue;
+    padding: 10px 10px;
+    border: none;
+    cursor: pointer;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+
+    
+}
+.logo{
+    color: red;
+    font-size: 28px;
+    font-weight: bold;
+}
+.sign{
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+}

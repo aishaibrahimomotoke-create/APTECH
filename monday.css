@@ -1,0 +1,54 @@
+.kk{
+    width: calc(100%-100px);
+    height: calc(30vh+50px);
+    margin: auto;
+    border: 1px solid black;
+    padding: 50px;
+    background-color: blueviolet;
+}
+@media screen and (min-width:480px){
+    body{
+        background-color: brown;
+    }
+
+@media  screen {
+    
+}
+    
+}
+h1{
+    font-size: larger;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+body{
+    background-color: aliceblue;
+}
+
+
+.div1{
+ background-color: green;
+ width: 400px;
+ height: 40px;
+ padding-left: 20px;
+
+}
+.div2{
+    background-color: rgb(42, 137, 196);
+     width: 400px;
+    height: 40px;
+    padding-left: 20px;
+
+}
+.div3{
+    background-color: pink;
+     width: 400px;
+     height: 40px;
+     padding-left: 20px;
+
+}
+.navbar ul{
+    display: flex;
+    list-style-type: none;
+    width: 100px;
+}

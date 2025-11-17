@@ -1,0 +1,21 @@
+.footer{
+    background-color: black;
+    color: azure;
+    padding: 40px 20px;
+    
+}
+body{
+    background-color: black;
+}
+.footercontainer{
+    display: flex;
+    justify-content: space-between;
+    gap: 100px;
+}
+.footercol{
+    flex: 1px;
+
+}
+.footerbottom{
+    text-align: center;
+}

@@ -1,0 +1,43 @@
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    background: linear-gradient(90deg,orange,pink);
+    align-items: center;
+    border: 2px;
+    border-radius: 20px;
+    
+}
+.navbar ul{
+    display: flex;
+    gap: 25px;
+}
+.navbar .logo{
+    font-weight: bold;
+    font-size: 28px;
+    font-style: italic;
+}
+.navbar ul li a{
+    color: black;
+}
+h1{
+    text-align: center;
+}
+.menu{
+    width:800px;
+    height:150px;
+    justify-self: center;
+    text-align: center;
+}
+.header{
+    background-color: orange;
+}
+.data{
+    background-color: pink;
+}
+h2{
+    font-style: italic;
+}
+.bb{
+    width: 300px;
+    height: 50px;
+}

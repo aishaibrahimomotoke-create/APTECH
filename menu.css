@@ -1,0 +1,42 @@
+body{
+  margin: 0%;
+}
+.nav{
+    margin-top: 30px;
+    padding-left: 50px;
+    list-style: none;
+    display: flex;
+}
+.menu1{
+    border: 1px solid black;
+    width: 90px;
+    height: 20px;
+    background-color: rgb(46, 126, 224);
+    margin-top: 10px;
+    color: aliceblue;
+    text-align: center;
+}
+.menu2{
+    border: 1px solid black;
+    width: 90px;
+    height: 20px;
+    background-color: rgb(47, 140, 96);
+    margin-top: 10px;
+    color: aliceblue;
+    text-align: center;
+
+}
+.menu3{
+    border: 1px solid black;
+    width: 90px;
+    height: 20px;
+    background-color: rgb(219, 91, 211);
+    margin-top: 10px;
+    color: aliceblue;
+    text-align: center;
+    
+}
+.every{
+    background-color: grey;
+    justify-content: space-between;
+}
